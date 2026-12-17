@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Static Website</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="logo" href="#">Trailhead</a>
+    <button class="menu-toggle" aria-label="Toggle menu" aria-expanded="false">Menu</button>
+    <nav class="nav" id="nav">
+      <a href="#home">Home</a>
+      <a href="#features">Features</a>
+      <a href="#gallery">Gallery</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <section class="hero" id="home">
+    <h1>Plan your next trip with confidence</h1>
+    <p>A simple page hosted for free on GitHub Pages.</p>
+    <a class="btn" href="#contact">Get in touch</a>
+  </section>
+
+  <main>
+    <section id="features" class="features">
+      <article class="card"><h2>Fast</h2><p>Lightweight pages that load quickly on mobile data.</p></article>
+      <article class="card"><h2>Flexible</h2><p>Layouts that adapt using flexbox, grid and relative units.</p></article>
+      <article class="card"><h2>Friendly</h2><p>Readable text and large tap targets on small screens.</p></article>
+    </section>
+
+    <section id="gallery" class="gallery">
+      <img src="https://picsum.photos/id/1018/800/500" alt="Mountain lake">
+      <img src="https://picsum.photos/id/1015/800/500" alt="River valley">
+      <img src="https://picsum.photos/id/1039/800/500" alt="Waterfall">
+    </section>
+
+    <section id="contact" class="contact">
+      <h2>Contact</h2>
+      <form>
+        <input type="text" placeholder="Your name" required>
+        <input type="email" placeholder="Your email" required>
+        <textarea rows="4" placeholder="Message"></textarea>
+        <button class="btn" type="submit">Send</button>
+      </form>
+    </section>
+  </main>
+
+  <footer class="footer">&copy; 2026 Trailhead. All rights reserved.</footer>
+
+  <script>
+    const toggle = document.querySelector('.menu-toggle');
+    const nav = document.getElementById('nav');
+    toggle.addEventListener('click', () => {
+      const open = nav.classList.toggle('open');
+      toggle.setAttribute('aria-expanded', open);
+    });
+  </script>
+</body>
+</html>
